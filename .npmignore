@@ -1,0 +1,14 @@
+# Not published to npm — kept for parity with the GitHub file list.
+# If this ever becomes an npm package, exclude dev-only files:
+tests/
+scripts/
+.github/
+*.md
+!README.md
+!LICENSE
+!CHANGELOG.md
+vite.config.mjs
+.editorconfig
+.nvmrc
+dist/
+node_modules/
